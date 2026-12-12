@@ -462,6 +462,22 @@ code {
   margin: 0.25rem 0 0;
 }
 
+/* ---------- research page ---------- */
+
+/* Tighten the gap between the "Research" hero and the first agenda section. */
+.research-page .page-hero {
+  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(0.6rem, 1.5vw, 1.2rem);
+}
+
+.research-page .path-section {
+  padding-top: clamp(1.6rem, 3vw, 2.6rem);
+}
+
+/* Justify the descriptive prose paragraphs (not the list entries). */
+.research-page .path-section > .container > p {
+  text-align: justify;
+}
+
 .area-list {
   list-style: none;
   margin: 0;
