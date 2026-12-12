@@ -653,6 +653,48 @@ code {
   text-decoration: underline;
 }
 
+/* ---------- abstract toggle ---------- */
+
+.abstract {
+  margin-top: 0.55rem;
+}
+
+.abstract summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.abstract summary::-webkit-details-marker {
+  display: none;
+}
+
+.abstract summary:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.abstract[open] summary {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.abstract p {
+  margin: 0.6rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  text-align: justify;
+}
+
 .pub-item {
   display: grid;
   grid-template-columns: 6.1rem minmax(0, 1fr);
