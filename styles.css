@@ -704,6 +704,11 @@ code {
   text-align: justify;
 }
 
+/* Hide the teaser while the full abstract is expanded (avoid duplication) */
+.abstract[open] + .abstract-teaser {
+  display: none;
+}
+
 .pub-item {
   display: grid;
   grid-template-columns: 6.1rem minmax(0, 1fr);
