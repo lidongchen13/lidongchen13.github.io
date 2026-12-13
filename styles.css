@@ -695,6 +695,14 @@ code {
   text-align: justify;
 }
 
+/* Short "key finding" teaser shown under each abstract toggle */
+.abstract-teaser {
+  margin: 0.45rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
 .pub-item {
   display: grid;
   grid-template-columns: 6.1rem minmax(0, 1fr);
