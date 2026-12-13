@@ -701,6 +701,7 @@ code {
   color: var(--ink-soft);
   font-size: 0.82rem;
   line-height: 1.55;
+  text-align: justify;
 }
 
 .pub-item {
